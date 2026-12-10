@@ -1,5 +1,5 @@
 /* HomeLines-Karte – Internet Monitor & Mobile Failover */
-const HL_VERSION = "0.9.2";
+const HL_VERSION = "0.9.3";
 // Haus-Symbol aus dem HomeLines-Logo (brand/icon.png), für den Kartenkopf
 /* Logo mit Schriftzug (ab 0.9.0): Schrift in currentColor, passt zu hell und dunkel */
 const HL_WORD = `<svg class="hlword" viewBox="14 22 2400 742" role="img" aria-label="HomeLines"><path fill="#bc001b" d="M777.09,701.32l-4.58-320.59,159.85,2.4L476.11,27.59,19.86,383.13l131.46,3.42,5.88,315.74L777.09,701.32ZM469.2,409.08h-92.66v-92.66h92.66V409.08ZM469.2,302.61h-92.66v-92.64h92.66V302.61ZM575.67,409.08h-92.65v-92.66h92.65V409.08ZM575.67,302.61h-92.65v-92.64h92.65V302.61Z"/><path fill="#d60029" fill-rule="evenodd" d="M607.62,753.58c-7.32,0-13.27-5.95-13.27-13.27v-134.14c0-7.32,5.95-13.27,13.27-13.27s13.26,5.95,13.28,13.26v134.15C620.89,747.63,614.94,753.58,607.62,753.58Z"/><path fill="#fff" d="M607.62,598.57c4.18,0,7.6,3.42,7.61,7.6v134.14c-.01,4.18-3.43,7.6-7.61,7.6s-7.6-3.42-7.6-7.6v-134.14C600.02,601.99,603.43,598.57,607.62,598.57H607.62ZM607.62,587.23c-10.45,0-18.94,8.5-18.94,18.94v134.14c0,10.44,8.49,18.94,18.94,18.94s18.94-8.5,18.94-18.94v-134.14C626.55,595.72,618.05,587.23,607.62,587.23H607.62Z"/><path fill="#7f0119" fill-rule="evenodd" d="M665.25,753.58c-7.32,0-13.27-5.95-13.27-13.27v-194.14c0-7.32,5.95-13.27,13.27-13.27s13.26,5.95,13.28,13.26v194.15C678.52,747.63,672.57,753.58,665.25,753.58Z"/><path fill="#fff" d="M665.25,538.57c4.18,0,7.6,3.42,7.61,7.6v194.14c-.01,4.18-3.43,7.6-7.61,7.6s-7.6-3.42-7.6-7.6v-194.14C657.65,541.99,661.06,538.57,665.25,538.57H665.25ZM665.25,527.23c-10.45,0-18.94,8.5-18.94,18.94v194.14c0,10.44,8.49,18.94,18.94,18.94s18.94-8.5,18.94-18.94v-194.14C684.17,535.72,675.67,527.23,665.25,527.23H665.25Z"/><path fill="#d67c8e" fill-rule="evenodd" d="M724.16,753.58c-7.31,0-13.27-5.95-13.27-13.27v-164.14c0-7.32,5.96-13.27,13.27-13.27s13.27,5.95,13.28,13.26v164.15C737.43,747.63,731.48,753.58,724.16,753.58Z"/><path fill="#fff" d="M724.16,568.57c4.19,0,7.6,3.42,7.61,7.6v164.14c0,4.18-3.42,7.6-7.61,7.6s-7.6-3.42-7.6-7.6v-164.14C716.56,571.99,719.98,568.57,724.16,568.57H724.16ZM724.16,557.23c-10.44,0-18.94,8.5-18.94,18.94v164.14c0,10.44,8.5,18.94,18.94,18.94s18.94-8.5,18.94-18.94v-164.14C743.09,565.72,734.59,557.23,724.16,557.23H724.16Z"/><g fill="currentColor"><path d="M859.31,442.82v108.35h135.71v-108.35h17.51v245.88h-17.51v-122.94h-135.71v122.94h-17.51v-245.88H859.31Z"/><path d="M1114.31,692.71c-45.24,0-80.26-35.38-80.26-90.1,0-59.83,39.4-93.03,82.81-93.03,48.52,0,81.35,36.48,81.35,90.11,0,64.94-44.87,93.02-83.54,93.02H1114.31ZM1115.4,678.12c36.48,0,65.3-32.83,65.3-77.7,0-32.1-17.87-76.25-64.2-76.25s-64.94,39.77-64.94,77.34c0,43.78,27.73,76.61,63.48,76.61H1115.4Z"/><path d="M1218.65,555.55c0-16.05-.37-28.09-1.46-41.96h16.41l1.1,30.65h.73c11.31-20.07,28.09-34.66,56.91-34.66,24.07,0,42.68,16.05,50.34,37.94h.73c4.74-10.21,11.31-18.24,17.88-23.71,11.3-9.12,22.98-14.23,41.58-14.23,17.15,0,57.28,9.49,57.28,75.88v103.24h-17.51v-101.78c0-39.4-15.32-62.75-45.6-62.75-21.89,0-39.04,16.42-45.97,34.66-1.46,5.11-2.92,10.95-2.92,17.51v112.36h-17.51v-109.8c0-31.38-14.96-54.73-43.41-54.73-23.35,0-41.95,18.97-48.52,39.4-1.46,5.11-2.55,10.95-2.55,17.15v107.98h-17.51V555.55Z"/><path d="M1496.99,599.32c0,55.82,30.65,78.07,66.76,78.07,25.54,0,38.67-5.1,48.52-9.85l4.38,13.5c-6.57,3.65-24.44,11.31-55.09,11.31-50.34,0-81.71-36.48-81.71-87.92,0-58.37,33.56-94.85,78.8-94.85,57.27,0,68.21,53.99,68.21,79.17,0,4.74,0,7.29-.73,10.57H1496.99ZM1608.62,585.46c.37-24.44-9.85-61.29-52.16-61.29-38.67,0-55.09,34.3-58.37,61.29H1608.62Z"/><path d="M1659.51,442.82h44.87v208.31h101.06v37.57h-145.93V442.82Z"/><path d="M1850.34,485.5c-14.95,0-24.8-10.94-24.8-24.07,0-13.87,10.21-24.44,25.17-24.44s24.81,10.57,25.17,24.44c0,13.13-9.85,24.07-25.17,24.07H1850.34ZM1828.09,688.7v-177.66h44.87v177.66H1828.09Z"/><path d="M1912.69,563.94c0-20.43-.73-37.58-1.46-52.9h39.04l2.18,26.63h1.1c8.02-13.86,27.36-30.64,56.91-30.64,31.01,0,63.11,20.06,63.11,76.24v105.43h-44.87v-100.32c0-25.54-9.49-44.87-33.93-44.87-17.87,0-30.28,12.77-35.02,26.27-1.46,3.64-2.19,9.12-2.19,14.22v104.7h-44.87V563.94Z"/><path d="M2145.11,612.46c1.09,32.1,26.27,45.96,54.72,45.96,20.8,0,35.39-3.28,49.25-8.02l6.57,30.64c-15.33,6.57-36.48,11.31-62.02,11.31-57.64,0-91.57-35.39-91.57-89.74,0-49.25,29.92-95.58,86.83-95.58s76.61,47.42,76.61,86.46c0,8.39-.73,14.95-1.46,18.97H2145.11ZM2223.18,581.08c.36-16.41-6.93-43.41-36.85-43.41-27.72,0-39.4,25.17-41.22,43.41H2223.18Z"/><path d="M2291.29,647.11c9.85,6.21,29.18,13.14,45.23,13.14,19.7,0,28.46-8.39,28.46-20.07s-7.3-17.87-29.19-25.9c-34.65-11.67-48.88-30.64-48.88-51.8,0-31.37,25.9-55.45,67.12-55.45,19.7,0,36.85,4.74,47.43,10.58l-9.12,31.37c-7.3-4.38-21.89-10.21-37.58-10.21s-24.8,8.02-24.8,18.97,8.39,16.41,31.01,24.8c32.46,11.31,47.06,27.73,47.42,54,0,32.46-25.17,55.81-72.23,55.81-21.52,0-40.86-5.11-53.99-12.4L2291.29,647.11Z"/></g></svg>`;
@@ -492,7 +492,24 @@ class HomeLinesCard extends HTMLElement {
     const s = this._s || {};
     const layout = JSON.parse(JSON.stringify(s.layout || hlLayoutFrom(this._config, s)));
     const names = {}; (s.wans || []).forEach(w => { names[w.id] = w.name || ""; });
-    this._ed = { layout, names, names0: { ...names }, sel: null, wins: {}, err: "" };
+    const wins = {};
+    if (!s.layout) {
+      // ab 0.9.3: Eine alte FRITZ!Box-Kachel (nur Vorlagentext oder Sprung auf ein Popup, keine Entitäten)
+      // bekommt beim Übernehmen gleich Rufnummern, Heizungen und das Fenster aus der FRITZ!Box-Vorlage.
+      const old = this._config.tiles || [];
+      layout.rows.filter(r => r.kind === "tile" && !(r.entities || []).length).forEach(r => {
+        const t = old.find(x => (x.window || `t-${hlSlug(x.name)}`) === r.id) || {};
+        const hint = [t.name, t.icon, t.text, t.navigation_path, (t.tap_action || {}).navigation_path].filter(Boolean).join(" ");
+        if (!/fritz|rufnummer|phone-classic/i.test(hint)) return;
+        const blocks = hlFritzTemplate(this._hass);
+        const ents = [...new Set(blocks.slice(0, 2).flatMap(b => b.ents || []))];
+        if (!ents.length) return;
+        r.entities = ents; r.combine = "fritz";
+        r.rules = [{ c: "err", any: "any", grp: "phone", when: "isnot", v: "registered" }, { c: "warn", any: "any", grp: "battery", when: "below", v: "20" }];
+        if (!(s.windows || {})[r.id]) wins[r.id] = blocks;
+      });
+    }
+    this._ed = { layout, names, names0: { ...names }, sel: null, wins, err: "" };
     this._render();
   }
   _edRowKey(r) { return r.kind === "tile" ? r.id : r.id; }
@@ -560,7 +577,7 @@ class HomeLinesCard extends HTMLElement {
               ${miss ? `<button class="hllink" data-ce="pick" data-i="${k}">neu wählen</button>` : `<button class="hlib" data-ce="eup" data-i="${k}" ${k === 0 ? "disabled" : ""} aria-label="nach oben">↑</button><button class="hlib" data-ce="edown" data-i="${k}" ${k === r.entities.length - 1 ? "disabled" : ""} aria-label="nach unten">↓</button>`}
               <button class="hlib" data-ce="erm" data-i="${k}" aria-label="entfernen">✕</button></div>`; }).join("")}
           <button class="hllink" data-ce="pick">+ Entität hinzufügen</button>
-          <label class="hlf">Auf der Kachel zeigen<select class="hlin" data-cf="rcombine">${[["single", "Wert der ersten Entität"], ["sum", "Summe"], ["avg", "Mittelwert"], ["max", "höchster Wert"], ["min", "niedrigster Wert"], ["list", "Werte nebeneinander"]].map(([k, n]) => `<option value="${k}"${r.combine === k ? " selected" : ""}>${n}</option>`).join("")}</select></label>
+          <label class="hlf">Auf der Kachel zeigen<select class="hlin" data-cf="rcombine">${[["single", "Wert der ersten Entität"], ["sum", "Summe"], ["avg", "Mittelwert"], ["max", "höchster Wert"], ["min", "niedrigster Wert"], ["list", "Werte nebeneinander"], ["fritz", "FRITZ!Box-Zusammenfassung"]].map(([k, n]) => `<option value="${k}"${r.combine === k ? " selected" : ""}>${n}</option>`).join("")}</select></label>
           <div class="hlfr"><span>Nicht erreichbare zählen</span>${sw("row-second", r.second === "bad", "nicht erreichbare zählen")}</div>
           <div class="hlsub">Warnfarben</div>
           ${r.rules.map((x, k) => `<div class="hlrule"><span class="hldot ${x.c}"></span>
@@ -936,22 +953,23 @@ class HomeLinesTile extends HTMLElement {
     const unit = c.unit ?? ((sts.find(st => st && st.attributes.unit_of_measurement) || { attributes: {} }).attributes.unit_of_measurement || "");
     const f = v => hlNum(v, unit, c.decimals).replace(unit ? " " + unit : /$^/, "");
     const mode = c.combine || (ents.length > 1 ? "sum" : "single");
-    let val = null, text;
-    if (mode === "list") text = ents.map(e => hlFmt(h, e) ?? "–").join(" · ");
+    let val = null, text, fz = null;
+    if (mode === "fritz") { fz = hlFritzSum(h, ents); text = fz.text; }
+    else if (mode === "list") text = ents.map(e => hlFmt(h, e) ?? "–").join(" · ");
     else if (mode === "single") { const st = sts[0]; const v = st ? parseFloat(st.state) : NaN; val = isNaN(v) ? null : v; text = !isNaN(v) ? `${f(v)}${unit ? " " + unit : ""}` : (st ? st.state : "–"); }
     else if (nums.length) {
       val = mode === "min" ? Math.min(...nums) : mode === "max" ? Math.max(...nums) : mode === "avg" ? nums.reduce((a, b) => a + b, 0) / nums.length : nums.reduce((a, b) => a + b, 0);
       text = `${f(val)}${unit ? " " + unit : ""}${mode === "sum" && ents.length > 1 ? " gesamt" : ""}`;
     } else text = "–";
-    if (bad && c.warn_unavailable) text += ` · ${bad} nicht erreichbar`;
+    if (bad && c.warn_unavailable && !fz) text += ` · ${bad} nicht erreichbar`;
     const num = x => (x === undefined || x === null || x === "" ? null : Number(x));
     const out = (lo, hi) => val != null && ((num(lo) != null && val < num(lo)) || (num(hi) != null && val > num(hi)));
     // Warnfarben als Sätze (ab 0.9.1) und fehlende Entitäten
     const lvl = c.rules ? hlLevel(h, c.rules, ents.filter(e => h.states[e])) : "";
     const miss = ents.filter(e => !h.states[e]).length;
     if (miss) text += ` · ⚠ ${miss} Wert fehlt`;
-    const err = out(c.error_below, c.error_above) || lvl === "err";
-    const warn = !err && ((bad > 0 && c.warn_unavailable) || out(c.warn_below, c.warn_above) || lvl === "warn" || miss > 0);
+    const err = out(c.error_below, c.error_above) || lvl === "err" || (fz && fz.lvl === "err");
+    const warn = !err && ((bad > 0 && c.warn_unavailable) || out(c.warn_below, c.warn_above) || lvl === "warn" || (fz && fz.lvl === "warn") || miss > 0);
     return { text, err, warn };
   }
   disconnectedCallback() { this._unsub(); }
@@ -960,7 +978,7 @@ class HomeLinesTile extends HTMLElement {
     this.shadowRoot.querySelector("ha-card").addEventListener("click", () => {
       const c = this._c, ta = c.tap_action || {};
       if (c.navigation_path || ta.navigation_path) hlNavigate(c.navigation_path || ta.navigation_path);
-      else if ((c.entities || []).length) {
+      else if ((c.entities || []).length || c.window) {  // ab 0.9.3 auch ohne Werte, wenn die Kachel ein Fenster hat
         const el = document.createElement("homelines-detail");
         el.hass = this._hass; el.open(null, "entities", { title: c.name, key: c.window, entities: c.entities, hours: Number(c.hours) || 24 });
         this._pop = hlOpenPopup(this._hass, null, null, { showCard: false, content: el, title: c.name });
@@ -992,7 +1010,7 @@ class HomeLinesTile extends HTMLElement {
     this.shadowRoot.querySelector(".n").textContent = this._c.name;
     const txt = this._c.text != null ? this._v.text : (calc ? calc.text : null);
     this.shadowRoot.querySelector(".s").textContent = txt == null ? "" : String(txt);
-    this.shadowRoot.querySelector(".ch").style.display = (this._c.navigation_path || (this._c.tap_action || {}).navigation_path || (this._c.entities || []).length) ? "" : "none";
+    this.shadowRoot.querySelector(".ch").style.display = (this._c.navigation_path || (this._c.tap_action || {}).navigation_path || (this._c.entities || []).length || this._c.window) ? "" : "none";
   }
 }
 
@@ -1052,12 +1070,39 @@ const popCss = `
 `;
 /* Übersicht (ab 0.8.4): je eine Zeile für Notfall-Strecke, Leitungen mit Detailwerten, Geschwindigkeit
    und Ausfälle – Werte auf einen Blick, Tipp öffnet das passende Detailfenster */
+/* Rohzustände, die Integrationen nicht übersetzen (z. B. Rufnummern der FRITZ!Box), ab 0.9.3 */
+const HL_STATE_DE = { "registered": "registriert", "not registered": "nicht registriert", "connected": "verbunden", "disconnected": "getrennt" };
+function hlDe(x) { return typeof x === "string" && HL_STATE_DE[x.toLowerCase()] ? HL_STATE_DE[x.toLowerCase()] : x; }
 function hlFmt(hass, e) {
   const st = e && hass.states[e]; if (!st || ["unavailable", "unknown"].includes(st.state)) return null;
   const v = parseFloat(st.state), u = st.attributes.unit_of_measurement || "";
   if (!isNaN(v) && /^-?[\d.]+$/.test(st.state)) return hlNum(v, u);
   if (e.startsWith("button.")) return null;
-  return st.state;
+  return hlDe(st.state);
+}
+/* FRITZ!Box-Zusammenfassung für Kacheln (ab 0.9.3): „4/4 Rufnummern · Heizung ok“ */
+const HL_PHONE_RE = /rufnummer_?\d*_status$|phone_number_?\d*_status$/;
+const HL_PHONE_OK = ["registered", "connected"];
+function hlFritzSum(h, ents) {
+  const phones = ents.filter(e => HL_PHONE_RE.test(e));
+  const bats = ents.filter(e => !phones.includes(e) && h.states[e] && (/_batterie$|_battery$/.test(e) || h.states[e].attributes.device_class === "battery"));
+  const parts = []; let lvl = "";
+  if (phones.length) {
+    const ok = phones.filter(e => h.states[e] && HL_PHONE_OK.includes(String(h.states[e].state).toLowerCase())).length;
+    parts.push(`${ok}/${phones.length} Rufnummern`);
+    if (ok < phones.length) lvl = "err";
+  }
+  if (bats.length) {
+    const name = e => hlEntName(h, e).replace(/\s*(Batterie|Battery)$/i, "");
+    const val = e => { const st = h.states[e]; const v = st ? parseFloat(st.state) : NaN; return isNaN(v) ? -1 : v; };
+    const worst = bats.map(e => [e, val(e)]).filter(([, v]) => v < 20).sort((a, b) => a[1] - b[1]);
+    if (worst.length) {
+      const [e, v] = worst[0];
+      parts.push(`${name(e)}: ${v < 0 ? "nicht erreichbar" : Math.round(v) + " %"}${worst.length > 1 ? ` (+${worst.length - 1})` : ""}`);
+      if (!lvl) lvl = "warn";
+    } else parts.push("Heizung ok");
+  }
+  return { text: parts.join(" · ") || "keine Werte", lvl };
 }
 function hlOverview(s, hass, extra = 0, hide = {}, order = null, dim = []) {
   // hide === null: nur die eigenen Kacheln (Übersicht aus)
@@ -1345,10 +1390,10 @@ const HL_WIZ = {
   battery: ["mdi:battery-60", "Batterien", "Heizung, Melder, Handy", (h, e) => h.states[e].attributes.device_class === "battery", "min", [{ c: "warn", any: "any", grp: "all", when: "below", v: "20" }, { c: "err", any: "any", grp: "all", when: "below", v: "10" }], "line"],
   conn: ["mdi:lan-connect", "Erreichbarkeit", "Geräte im Netz (Ping)", (h, e) => e.startsWith("binary_sensor.") && h.states[e].attributes.device_class === "connectivity", "ok_of", [{ c: "err", any: "any", grp: "all", when: "is", v: "off" }], "strip"],
   temp: ["mdi:thermometer", "Temperatur", "Fühler und Geräte", (h, e) => h.states[e].attributes.device_class === "temperature", "max", [{ c: "warn", any: "any", grp: "all", when: "above", v: "70" }], "line"],
-  fritz: ["mdi:phone-classic", "FRITZ!Box", "Telefonie, DECT, WLAN, Router", null, "list", [], null],
+  fritz: ["mdi:phone-classic", "FRITZ!Box", "Telefonie, DECT, WLAN, Router", null, "fritz", [], null],
   empty: ["mdi:information-outline", "Etwas anderes", "leere Kachel, selbst füllen", () => false, "single", [], null],
 };
-const HL_WIZ_TXT = { sum: "Summe", min: "niedrigster Wert", max: "höchster Wert", ok_of: "„X von Y in Ordnung“", list: "Werte nebeneinander", single: "Wert der ersten Entität" };
+const HL_WIZ_TXT = { fritz: "„4/4 Rufnummern · Heizung ok“", sum: "Summe", min: "niedrigster Wert", max: "höchster Wert", ok_of: "„X von Y in Ordnung“", list: "Werte nebeneinander", single: "Wert der ersten Entität" };
 function hlAssist(h) {
   return new Promise(res => {
     const ov = hlOverlay(""), box = ov.firstChild, st = { k: null, picks: [] };
@@ -1377,7 +1422,7 @@ function hlAssist(h) {
       if (ev.target.closest("[data-make]")) {
         const w = HL_WIZ[st.k], ents = st.picks.slice(), fritz = st.k === "fritz";
         const row = { id: `t-${hlSlug(w[1])}-${Date.now().toString(36).slice(-4)}`, kind: "tile", on: true, name: w[1], icon: w[0], entities: ents,
-          combine: fritz ? "list" : w[4], second: st.k === "power" ? "bad" : "none",
+          combine: fritz ? "fritz" : w[4], second: st.k === "power" ? "bad" : "none",
           rules: fritz ? [{ c: "err", any: "any", grp: "phone", when: "isnot", v: "registered" }, { c: "warn", any: "any", grp: "battery", when: "below", v: "20" }] : JSON.parse(JSON.stringify(w[5])) };
         const win = fritz ? st.blocks : st.k === "empty" || !ents.length ? null : [
           { t: "values", title: "Werte", ents: ents.slice(), rules: JSON.parse(JSON.stringify(w[5])), style: "tiles" },
@@ -1598,8 +1643,8 @@ class HomeLinesDetail extends HTMLElement {
   _val(e) {
     const h = this._hass, st = h && h.states[e];
     if (!st || ["unavailable", "unknown"].includes(st.state)) return null;
-    try { if (h.formatEntityState) return h.formatEntityState(st); } catch (err) { /* ältere HA */ }
-    return hlFmt(h, e) ?? st.state;
+    try { if (h.formatEntityState) return hlDe(h.formatEntityState(st)); } catch (err) { /* ältere HA */ }
+    return hlFmt(h, e) ?? hlDe(st.state);
   }
   async _load(blocks) {
     const sp = this._spec, h = this._hass;

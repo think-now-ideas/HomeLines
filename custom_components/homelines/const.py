@@ -4,7 +4,7 @@ from __future__ import annotations
 
 DOMAIN = "homelines"
 NAME = "HomeLines"
-VERSION = "0.9.2"
+VERSION = "0.9.3"
 
 PLATFORMS = ["binary_sensor", "button", "sensor", "switch", "time"]
 

@@ -108,7 +108,7 @@ def clean_windows(w: Any) -> dict[str, list[dict]]:
 
 # ---------------------------------------------------------------------- Aufbau der Karte (ab 0.9.1)
 BUILTIN_ROWS = ("backup", "speed", "outages")
-COMBINE = ("single", "sum", "avg", "min", "max", "list", "ok_of", "count_on")
+COMBINE = ("single", "sum", "avg", "min", "max", "list", "ok_of", "count_on", "fritz")
 MAX_ROWS = 24
 
 

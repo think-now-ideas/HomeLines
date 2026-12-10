@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.9.3 – FRITZ!Box-Kachel fasst zusammen
+- **FRITZ!Box-Zusammenfassung auf der Kachel:** „4/4 Rufnummern · Heizung ok“ statt der Rohwerte nebeneinander. Ist eine Heizungs-Batterie unter 20 % oder nicht erreichbar, steht dort ihr Name mit Wert (gelb); ist eine Rufnummer nicht registriert, wird die Kachel rot. Neue Auswahl unter „Auf der Kachel zeigen“: **FRITZ!Box-Zusammenfassung**; der Assistent „+ Kachel → FRITZ!Box“ stellt sie gleich ein.
+- **Auf Deutsch:** Rufnummern-Zustände wie „registered“ heißen auf Kacheln und im Fenster „registriert“ (ebenso „nicht registriert“, „verbunden“, „getrennt“).
+- **Fehler behoben:** Eine eigene Kachel ohne Entitäten reagierte nicht aufs Antippen. Jetzt öffnet sie ihr Fenster (dort lassen sich mit ✎ Werte wählen).
+- **Übernahme alter FRITZ!Box-Kacheln:** Bestand die Kachel in der Kartenkonfiguration nur aus einem Vorlagentext oder einem Sprung auf ein Popup, bekommt sie beim ersten Speichern mit ✎ gleich Rufnummern, Heizungen, die Zusammenfassung und das Fenster aus der FRITZ!Box-Vorlage.
+
 ## 0.9.2 – Benachrichtigung bei Warnfarbe, Einstellungen sichern und laden
 - **Melden bei Warnfarbe:** Jede Warnfarbe einer eigenen Kachel lässt sich auf „melden“ stellen. HomeLines schickt dann eine Nachricht, sobald die Kachel gelb oder rot wird (mit Grund, z. B. „Akku Küche: unter 20“), und eine, wenn wieder alles in Ordnung ist – keine Wiederholungen, kein Melden beim Start.
 - Empfänger wie bei den anderen Meldungen unter *HomeLines → Konfigurieren → Meldungen*, neue Meldungsart „Warnfarbe einer Kachel“.
